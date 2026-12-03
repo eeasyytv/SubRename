@@ -11,16 +11,16 @@ Grab `SubRename.zip` from the Releases page, unzip it, and run `SubRename.exe` (
 
 ## الأمان / Security
 - البرنامج **غير موقّع رقميا**، فممكن Windows SmartScreen أو برنامج الحماية يطلع تحذير غلط (false alarm). ده شائع في البرامج الصغيرة غير الموقّعة.
-- **مفيش ضمان إن البرنامج آمن.**
 - **الكود المصدري لسه مش منشور هنا.** ده ملف جاهز بس، فمقدرش تبنيه بنفسك دلوقتي. لو مش واثق، متستخدمهوش. هيتضاف الكود لما يكون جاهز.
 - بعد فك الضغط، قارن SHA-256 بتاع `SubRename.exe` بالقيمة دي:
   `a374b0ef085003503603f8c67076156514d843fc3c6153318f73cfb34ef8a26b`
+- تقدر تبحث عن الـ SHA-256 ده بنفسك في بوابة Kaspersky Threat Intelligence: https://opentip.kaspersky.com/
 
 - The exe is **unsigned**, so Windows SmartScreen or your antivirus may show a false alarm. This is common for small unsigned programs.
-- **There is no guarantee that it is safe.**
 - **The source code is not published here yet.** This repository only holds the ready-made program, so you cannot build it yourself for now. If you are unsure, do not use it. The source will be added when it is available.
 - After unzipping, compare the SHA-256 of `SubRename.exe` with:
   `a374b0ef085003503603f8c67076156514d843fc3c6153318f73cfb34ef8a26b`
+- You can look up this SHA-256 yourself on the Kaspersky Threat Intelligence Portal: https://opentip.kaspersky.com/
 
 It was tested on Windows by one person only; try it on a copy of your files first. / اتجرب على ويندوز من شخص واحد بس، جرّبه على نسخة من ملفاتك الأول.
 
